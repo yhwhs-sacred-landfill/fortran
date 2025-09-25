@@ -1,0 +1,9 @@
+build:
+	gfortran hello.f90 -o hello
+	@echo "You can now run ./hello"
+
+run:
+	./hello
+
+clean:
+	rm -f hello
